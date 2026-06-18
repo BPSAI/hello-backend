@@ -1,0 +1,10 @@
+roles:
+  - navigator
+  - driver
+  - reviewer
+
+capabilities:
+  - planning
+  - implementation
+  - code_review
+  - testing

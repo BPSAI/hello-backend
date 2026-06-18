@@ -1,0 +1,7 @@
+project:
+  name: hello-backend
+  stack: python
+  repo_url: https://github.com/BPSAI/hello-backend
+
+pm:
+  provider: none
